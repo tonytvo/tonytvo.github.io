@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Tony Vo Blog RSS Feed]]></title><description><![CDATA[Conversations on agile technical practice and investments.]]></description><link>https://tonytvo.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Sat, 26 Dec 2026 15:30:53 GMT</lastBuildDate><item><title><![CDATA[business quality analysis]]></title><description><![CDATA[Why? to know what I own and why I own it, in words a child could follow to tell a good business from a good story to see why high profits…]]></description><link>https://tonytvo.github.io/business-quality-analysis/</link><guid isPermaLink="false">https://tonytvo.github.io/business-quality-analysis/</guid><pubDate>Sat, 26 Dec 2026 22:12:03 GMT</pubDate><content:encoded>&lt;h1 id=&quot;why&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#why&quot; aria-label=&quot;why permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Why?&lt;/h1&gt;
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Tony Vo Blog RSS Feed]]></title><description><![CDATA[Conversations on agile technical practice and investments.]]></description><link>https://tonytvo.github.io</link><generator>GatsbyJS</generator><lastBuildDate>Sat, 26 Dec 2026 15:54:14 GMT</lastBuildDate><item><title><![CDATA[business quality analysis]]></title><description><![CDATA[Why? to know what I own and why I own it, in words a child could follow to tell a good business from a good story to see why high profits…]]></description><link>https://tonytvo.github.io/business-quality-analysis/</link><guid isPermaLink="false">https://tonytvo.github.io/business-quality-analysis/</guid><pubDate>Sat, 26 Dec 2026 22:12:03 GMT</pubDate><content:encoded>&lt;h1 id=&quot;why&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#why&quot; aria-label=&quot;why permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Why?&lt;/h1&gt;
 &lt;ul&gt;
 &lt;li&gt;to know what I own and why I own it, in words a child could follow&lt;/li&gt;
 &lt;li&gt;to tell a good business from a good story&lt;/li&gt;
@@ -1872,11 +1872,11 @@
 &lt;li&gt;&lt;strong&gt;Explain why it is cheap.&lt;/strong&gt; If I can’t, I haven’t finished&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Write down the most I’d pay&lt;/strong&gt;, and wait&lt;/li&gt;
 &lt;/ol&gt;
+&lt;p&gt;&lt;em&gt;Greenwald draws the whole job as four steps:&lt;/em&gt; &lt;strong&gt;search → value → research → manage risk&lt;/strong&gt;. &lt;em&gt;Each step needs its own reason why I’m on the right side of the trade.&lt;/em&gt;&lt;/p&gt;
 &lt;h1 id=&quot;how-this-article-is-organised&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#how-this-article-is-organised&quot; aria-label=&quot;how this article is organised permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;How this article is organised&lt;/h1&gt;
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Parts 1 to 3&lt;/strong&gt; are the valuation itself: how to think, what it’s worth and what to pay. They can be read alone&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Parts 4 to 7&lt;/strong&gt; are everything else the three books cover: reading a company, lending, where bargains hide, and people. Use them as a reference&lt;/li&gt;
-&lt;li&gt;At the end, &lt;a href=&quot;#where-each-chapter-went&quot;&gt;the map of the three books&lt;/a&gt; shows where every chapter went&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h1 id=&quot;where-they-agree&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#where-they-agree&quot; aria-label=&quot;where they agree permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Where they agree&lt;/h1&gt;
 &lt;ul&gt;
@@ -2021,6 +2021,44 @@
 &lt;ul&gt;
 &lt;li&gt;“The stock market is a voting machine rather than a weighing machine.” The price is the sum of opinions, and facts reach it only through people&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Note: the famous version, “voting in the short run, weighing in the long run”, isn’t in the 1940 text. In my notes on the partnership letters, it is Buffett who credits it to Graham. Klarman repeats it too. I quote the 1940 sentence, and call the other one a later saying&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mr. Market&lt;/strong&gt; is Graham’s picture of all those people. Every day he offers to buy or sell at a price he makes up, sometimes sensible and sometimes silly. I may use his prices. I don’t have to take his advice&lt;/li&gt;
+&lt;li&gt;In 1937 the market valued General Electric at $1,870 million, and about a year later at $784 million. Graham and Dodd ask what could have destroyed more than half of such a company in twelve months. Nothing had&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/41f92738ba964bae86228655183da7fb/aa440/what-moves-a-price.png&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 63.92405063291139%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAANCAYAAACpUE5eAAAACXBIWXMAABcSAAAXEgFnn9JSAAAB2ElEQVR42p2T23LTMBCG/f5vwgVX3HEDZQbotPSiSbBdNw6Jc3JsJ5Ely7J18F9JkJDpcCh45ptdrbS/5F0pyPMc03SG9WaLRbbE1o7niwxd1+F/vkA0DPt8g7oqPKI+oiUHGMExdC1022BQ8uWCcr/B+u4K+f0nVJNrDKsYZhVZG0HMRqDxF6hq/WP58HdBfdiAfL0GiW/BkjuQ6Ab04daK3cMsQ5hsDFlkkFqfk4bh98LBIDsYXmNoqbUU2vrGQ33MxzuBru+90Ens0l4SsKbxTUln32xDduCtAGs4qINx7IoSDecQQoBS6iGE+KYxxrzfti24XeMICKkxGo0RRZFnOp0ijmOkaYqiKDwu0SWVZYkkSfyc28DNhWF4FnabBUr2oDUBo7W1R5DjHrXtcn08QPAGbt5o5U8kpYQxxqNtTZ+jlEJQMo3JkiFcUcwqBetiUQNzAqSlQrTtsKsVpK3hnxpyrmGSt3j1PsHrD494c7PC21GFq4cGn+caH9Me72KOJLdig3nBpbFdLpjBKOMI18KelGOcNZhY/7EaMN0DSQUUzT+8FG3ro+xLcJx87ca2du43pb1Wff+9fr0dX+JivxTse7vYJ8if/gmf2PuCO4FLXOy54BM3T+pxqWLDiQAAAABJRU5ErkJggg==&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;What moves a price: market factors, future value and value today all pass through people before they reach the price&quot;
+        title=&quot;&quot;
+        src=&quot;/static/41f92738ba964bae86228655183da7fb/f058b/what-moves-a-price.png&quot;
+        srcset=&quot;/static/41f92738ba964bae86228655183da7fb/c26ae/what-moves-a-price.png 158w,
+/static/41f92738ba964bae86228655183da7fb/6bdcf/what-moves-a-price.png 315w,
+/static/41f92738ba964bae86228655183da7fb/f058b/what-moves-a-price.png 630w,
+/static/41f92738ba964bae86228655183da7fb/40601/what-moves-a-price.png 945w,
+/static/41f92738ba964bae86228655183da7fb/78612/what-moves-a-price.png 1260w,
+/static/41f92738ba964bae86228655183da7fb/aa440/what-moves-a-price.png 1500w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Read their diagram from left to right. Only the bottom box can be checked today. The middle one belongs to both investment and speculation, which is why honest people disagree about it&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&quot;what-to-look-at-and-how-much-to-trust-it&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#what-to-look-at-and-how-much-to-trust-it&quot; aria-label=&quot;what to look at and how much to trust it permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;What to look at, and how much to trust it&lt;/h2&gt;
 &lt;h3 id=&quot;what-analysis-can-do&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#what-analysis-can-do&quot; aria-label=&quot;what analysis can do permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;What analysis can do&lt;/h3&gt;
@@ -2481,6 +2519,39 @@
 &lt;ul&gt;
 &lt;li&gt;This is Greenwald’s best idea. I have two independent measurements, one from the balance sheet and one from the income statement. The &lt;strong&gt;gap&lt;/strong&gt; between them tells me what kind of business it is&lt;/li&gt;
 &lt;/ul&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/aaa5ba484b7583a981279c521c8c74b9/aa440/three-layers-of-value.png&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 60.12658227848101%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAMCAYAAABiDJ37AAAACXBIWXMAABcSAAAXEgFnn9JSAAACKUlEQVR42o2TPWgUQRTHr7C0UEhlYSEWWlooip2omEYbIaiFYBoLQbEQbSxsLA4LURRFsPCDyClJOALRQyWcioJH0KC3IZG7y+5md2+zu3J3u3uzs7t/Z97exZwo8cHbmTfz9jfvvXmTgxDDMKDrOmq1GizLgqZpUFWV1uR8ScyXhU+j0SC7Xq+DMYa/SU5+ut0uqe/7NIZhSNqfs26ImEeIWLi6l6bpv4F/inSV/knvH6OV4NOPDhSTk805p8OSJPk/4Cq4B1ywIoyVNcworewAYxmKosDzPARBQNqPeADYj+irznG91MHddwHZL6sMZwtt5F/75MNYVqIoigi0NtIBYNxbf1oJsSvv4OAdD1Gc4nY5wOYrTQzf8wjoeS5dmrwg27YJGsfxb2AsvAIWoxNmi+NfQuy7YePYfYcOefDBx/ZrFkYeugR0nBXqANM0qSuazSZc1yUoActzFvaen8aBSyU4rS6ev9cwdLKIPRffiHRS3CouYNPIJI5cLZOdJLFIl6+pdTpYw+JHDVtOvMC20xPQbB9jb2vYMPwYO85MEiBf+IbcoUfYf2GabNdxKGXZPrKO/faSt0/AVxUdW08VsHN0AoYboDBTw9DxZ9h9bgpc5HxzvIqNR5/g8OUSAWVqTIAkTELkKBtdjgRsBxFm53XMLZrCOYXttVH+PI/Z6pKoWYqVnwEq31Usqg7WEwLKNpAvgUeMeoqJFHiUaWbLl8JEdHxd4C8/znOXGu4orQAAAABJRU5ErkJggg==&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;Three layers of value: assets first, then earnings power, then growth&quot;
+        title=&quot;&quot;
+        src=&quot;/static/aaa5ba484b7583a981279c521c8c74b9/f058b/three-layers-of-value.png&quot;
+        srcset=&quot;/static/aaa5ba484b7583a981279c521c8c74b9/c26ae/three-layers-of-value.png 158w,
+/static/aaa5ba484b7583a981279c521c8c74b9/6bdcf/three-layers-of-value.png 315w,
+/static/aaa5ba484b7583a981279c521c8c74b9/f058b/three-layers-of-value.png 630w,
+/static/aaa5ba484b7583a981279c521c8c74b9/40601/three-layers-of-value.png 945w,
+/static/aaa5ba484b7583a981279c521c8c74b9/78612/three-layers-of-value.png 1260w,
+/static/aaa5ba484b7583a981279c521c8c74b9/aa440/three-layers-of-value.png 1500w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
 &lt;table&gt;
 &lt;thead&gt;
 &lt;tr&gt;
@@ -2551,6 +2622,39 @@
 &lt;/tr&gt;
 &lt;/tbody&gt;
 &lt;/table&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/e90c6a5b609fb37c8b4822b172100f80/aa440/assets-against-earnings.png&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 58.22784810126582%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAMCAYAAABiDJ37AAAACXBIWXMAABcSAAAXEgFnn9JSAAACVElEQVR42o1TS2tTQRS+P8AXbgXRnW4UoX/Avbhx4WPRlRAViVJTXPioCqZiQVwIbqzoomhiYkS70C4UKT6jC0ERk6ZpkvvIbao3ua+5d+7jc2ZuY4IF8cDHmfnOmW/OzJyRFLmFRqMBXdehaRoarRYURUGz2YQsy1BVFS3GVSoVkcfH9XpdwLIscIvjGH2TaqqBzrKONhO0WYKpNdBua9DabbGJYRjwPA+2bcN1XRBChOcIgoCrMUSJ54I0jBFFEcIwFDvFAUXIEvsc9/8yHg0GBULCf5rYbOhofbPn8+jkriHSqgNBUXX8p+qBSB9/83HCR2zgZvfDHt0M+u7xUIVxyLD2PpJljA88dKtfYC19T+IiFAi4N47ASm1D8Gk2EQxZ/GJJxdHpGn7oVJD8XrkVygYO35GRf/Ie3qkdMM7tBZxlVFbA8hcxUVLQvX4ITmor6MeniaDrR9h1pYENGRkv5spwnt9G7+tbETyT1yGdVDF28zWb7ESXC3odvKxSrEsvYs/VJvTsQbjHt4OWn60K0hi7L9ex6byBuewF4ICE3q2UCI7n20JwnAue2ILu2AhAdLxaCLA+vYCRyRY6l/aBjG5kd1hMBIkfYHJWRfqhijfFHKzp0+jNF0SwWF7BsRkV90ofYNzNwChMsWf9iW+Kg0xOxsSjGpYeTMG8fxZO5bNoISlivRb4Dnynix5r3h6hsH0q+s9zbfYeFmtqE4brw/QoHNbQtmWCEgue08Mvm81pAJOtpZRC4r+AEAbPh8/GHnGRcCTxnBMgq95b249DX+83NrhmHxVgDPMAAAAASUVORK5CYII=&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;Kettle Co. at three profit margins: earnings power below, near and far above the cost to rebuild&quot;
+        title=&quot;&quot;
+        src=&quot;/static/e90c6a5b609fb37c8b4822b172100f80/f058b/assets-against-earnings.png&quot;
+        srcset=&quot;/static/e90c6a5b609fb37c8b4822b172100f80/c26ae/assets-against-earnings.png 158w,
+/static/e90c6a5b609fb37c8b4822b172100f80/6bdcf/assets-against-earnings.png 315w,
+/static/e90c6a5b609fb37c8b4822b172100f80/f058b/assets-against-earnings.png 630w,
+/static/e90c6a5b609fb37c8b4822b172100f80/40601/assets-against-earnings.png 945w,
+/static/e90c6a5b609fb37c8b4822b172100f80/78612/assets-against-earnings.png 1260w,
+/static/e90c6a5b609fb37c8b4822b172100f80/aa440/assets-against-earnings.png 1500w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
 &lt;ul&gt;
 &lt;li&gt;At 6%, the kettles are fine and the managers aren’t. The assets say $18, but I’d receive $9&lt;/li&gt;
 &lt;li&gt;At 12%, it’s an ordinary, competent company. A plan to double its sales is worth &lt;em&gt;nothing&lt;/em&gt; to me&lt;/li&gt;
@@ -2649,6 +2753,31 @@
 &lt;li&gt;Four rules for that number: above $1 only with a moat; if most profit is paid out, precision hardly matters; if a company keeps a third of its profit and grows no faster than its market, use zero; idle cash is worth about 80 cents&lt;/li&gt;
 &lt;li&gt;The book’s own example, Consolidated General: $240 million of profit at a price of $4 billion. Cash 3.6% + growth 3.5% + reinvestment 3.7% = 10.8%, against about 7% elsewhere&lt;/li&gt;
 &lt;li&gt;If I pay more than the business is worth, its growth works on the &lt;em&gt;value&lt;/em&gt; and not on my price. I pay $200 for something worth $100 that grows 8%: I gain $8, which is 4%&lt;/li&gt;
+&lt;li&gt;The same business growing 8%, at three prices:&lt;/li&gt;
+&lt;/ul&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;I pay&lt;/th&gt;
+&lt;th&gt;What the growth adds to my yearly return&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Half of value&lt;/td&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Full value&lt;/td&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Twice the value&lt;/td&gt;
+&lt;td&gt;4%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Fade:&lt;/strong&gt; the yearly chance that the moat breaks. &lt;strong&gt;72 ÷ the years until I’d give it a 50% chance of being dead.&lt;/strong&gt; Fifty years costs 1.4 points a year. Eighteen years costs 4&lt;/li&gt;
 &lt;li&gt;The past can’t show fade, because the companies I can study are still alive&lt;/li&gt;
 &lt;li&gt;Compare the result with what similar risk pays elsewhere. That gap is the margin of safety&lt;/li&gt;
@@ -2713,11 +2842,45 @@
 &lt;li&gt;&lt;strong&gt;Intel.&lt;/strong&gt; The tool had to change with the company: assets in the 1980s, earnings power around 1990, return after that
 &lt;ul&gt;
 &lt;li&gt;Near asset value in 1986 it made 31% a year for five years&lt;/li&gt;
+&lt;li&gt;At the end of 1988 the market value was about $4.3 billion, below an earnings power value of $4.8 billion. The fastest-growing part of the company cost nothing&lt;/li&gt;
 &lt;li&gt;In March 1999 the method gave about 5.5% after fade. Over the next fifteen years, a great company paid its shareholders 0.7% a year&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Note: some printed figures in this chapter don’t add up, above all for 1987, so I use the lesson more than the numbers&lt;/em&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;/li&gt;
 &lt;/ul&gt;
+&lt;p&gt;&lt;span
+      class=&quot;gatsby-resp-image-wrapper&quot;
+      style=&quot;position: relative; display: block; margin-left: auto; margin-right: auto; max-width: 630px; &quot;
+    &gt;
+      &lt;a
+    class=&quot;gatsby-resp-image-link&quot;
+    href=&quot;/static/0635db352991c6124d95ca12f78b7930/aa440/intel-price-against-value.png&quot;
+    style=&quot;display: block&quot;
+    target=&quot;_blank&quot;
+    rel=&quot;noopener&quot;
+  &gt;
+    &lt;span
+    class=&quot;gatsby-resp-image-background-image&quot;
+    style=&quot;padding-bottom: 58.22784810126582%; position: relative; bottom: 0; left: 0; background-image: url(&apos;data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAMCAYAAABiDJ37AAAACXBIWXMAABcSAAAXEgFnn9JSAAABSUlEQVR42p1TAW7DIAzs/1+5Sk2ztAFCgECAcLOpkmVd1E6zdBgs+zC2OVlr0TQNhBBo2xa3263ifD5XzTZG13VVxxjxSk4hBCilYIyB1rqC91LKame92hk55/eE/5GlACllQsKyLN+EpZTt8LxfsRfOcHITRqmpDFyermY+z/ODcM/Osc8E1c4+cUa2I6ZhgBst5mBhjcY4jrVE0zT9fHLZkSaKD3MmZ49BDIQe3iro4CBTgF4i+kjaGhgiXMkq4aMgGUtM8M5D9Aqf9BQhBXotcHcGioJljvDkl+nGVJbXTbkKiQ8ai7tREJSFCtRxyoQHJFPu5SDwqDRbUybKTo4a1nscdb3sSvKWkJeUItrrFc3lUucOBwR/lRPPEf+W/Y1c5P2P4JHYmkd+dXR2jfhFyG13zsHTk1nzBRzA59XGWG2s1/PzV/wCOgisr8c0bk4AAAAASUVORK5CYII=&apos;); background-size: cover; display: block;&quot;
+  &gt;&lt;/span&gt;
+  &lt;img
+        class=&quot;gatsby-resp-image-image&quot;
+        alt=&quot;Intel, 1988 to 1991: market value against earnings power value and rebuilt assets&quot;
+        title=&quot;&quot;
+        src=&quot;/static/0635db352991c6124d95ca12f78b7930/f058b/intel-price-against-value.png&quot;
+        srcset=&quot;/static/0635db352991c6124d95ca12f78b7930/c26ae/intel-price-against-value.png 158w,
+/static/0635db352991c6124d95ca12f78b7930/6bdcf/intel-price-against-value.png 315w,
+/static/0635db352991c6124d95ca12f78b7930/f058b/intel-price-against-value.png 630w,
+/static/0635db352991c6124d95ca12f78b7930/40601/intel-price-against-value.png 945w,
+/static/0635db352991c6124d95ca12f78b7930/78612/intel-price-against-value.png 1260w,
+/static/0635db352991c6124d95ca12f78b7930/aa440/intel-price-against-value.png 1500w&quot;
+        sizes=&quot;(max-width: 630px) 100vw, 630px&quot;
+        style=&quot;width:100%;height:100%;margin:0;vertical-align:middle;position:absolute;top:0;left:0;&quot;
+        loading=&quot;lazy&quot;
+        decoding=&quot;async&quot;
+      /&gt;
+  &lt;/a&gt;
+    &lt;/span&gt;&lt;/p&gt;
 &lt;h2 id=&quot;more-about-moats-and-growth&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#more-about-moats-and-growth&quot; aria-label=&quot;more about moats and growth permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;More about moats and growth&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;&lt;a href=&quot;/business-quality-analysis&quot;&gt;Business quality analysis&lt;/a&gt; covers moats in detail. These are Greenwald’s own points.&lt;/em&gt;&lt;/p&gt;
 &lt;h3 id=&quot;what-isnt-a-moat&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#what-isnt-a-moat&quot; aria-label=&quot;what isnt a moat permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;What isn’t a moat&lt;/h3&gt;
@@ -2735,11 +2898,33 @@
 &lt;li&gt;&lt;strong&gt;Size in one market, together with 3.&lt;/strong&gt; Size alone can be copied. Captive customers alone get old. Together they win the &lt;em&gt;next&lt;/em&gt; customer and the next technology&lt;/li&gt;
 &lt;/ol&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Size is local.&lt;/strong&gt; With 60% of Arkansas, Walmart had shorter routes, cheaper advertising and managers who travelled less. That didn’t travel to other countries&lt;/li&gt;
-&lt;li&gt;It has to be defended. Match every price cut and feature early&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;How wide is it?&lt;/strong&gt; Share a rival needs ÷ share that changes hands each year. Coca-Cola: 20% ÷ 0.2% = 100 years. Luxury cars: two to four&lt;/li&gt;
-&lt;li&gt;Two companies can share one moat, like Coke and Pepsi, if both hold back&lt;/li&gt;
-&lt;li&gt;&lt;em&gt;Note: the book’s example of Intel against AMD aged badly. As far as I know, AMD could rent the scale it lacked&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Economists call size here &lt;strong&gt;economies of scale&lt;/strong&gt;: the fixed cost is spread over more customers, so each one costs less&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Network effects&lt;/strong&gt; are the same thing seen from the customer’s side. The more people use a card, a marketplace or an operating system, the more it is worth to each of them&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Every item on this list is a &lt;strong&gt;barrier to entry&lt;/strong&gt;: something the company inside can do and a newcomer can’t. Without one, Greenwald’s answer is always case two&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Intel in the 1990s shows the sum. AMD spent about a fifth of Intel’s research money, and to match it would have needed 50–100% of its own sales&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Size is local.&lt;/strong&gt; With 60% of Arkansas, Walmart had shorter routes, cheaper advertising and managers who travelled less. That didn’t travel to other countries&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;It has to be defended. Match every price cut and feature early&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;How wide is it?&lt;/strong&gt; Share a rival needs ÷ share that changes hands each year. Coca-Cola: 20% ÷ 0.2% = 100 years. Luxury cars: two to four&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Two companies can share one moat, like Coke and Pepsi, if both hold back&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;em&gt;Note: the book’s example of Intel against AMD aged badly. As far as I know, AMD could rent the scale it lacked&lt;/em&gt;&lt;/p&gt;
+&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&quot;five-kinds-of-growth&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#five-kinds-of-growth&quot; aria-label=&quot;five kinds of growth permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Five kinds of growth&lt;/h3&gt;
 &lt;ul&gt;
@@ -3009,7 +3194,7 @@
 &lt;h3 id=&quot;too-hard&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#too-hard&quot; aria-label=&quot;too hard permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Too hard&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;Some businesses can’t be valued. In 1940 Graham and Dodd already said that a &lt;em&gt;typical&lt;/em&gt; share, picked at random, won’t give a dependable value. Analysis is for finding the few that do&lt;/li&gt;
-&lt;li&gt;Nobody calls strikes. I can let a hundred go by&lt;/li&gt;
+&lt;li&gt;Nobody calls strikes. I can let a hundred go by, and wait for the &lt;strong&gt;fat pitch&lt;/strong&gt;, the easy ball right over the plate&lt;/li&gt;
 &lt;li&gt;Two readings of the same question. Baldwin Locomotive had better prospects at the end of 1933, and an advisory service said to hold it and sell Beatrice Creamery. Nobody had asked what either was &lt;em&gt;worth&lt;/em&gt;. Beatrice had six times the sales and nine times the past earnings per share, at almost the same price. Baldwin went bankrupt in 1935, and Beatrice more than doubled&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&quot;research-and-managers&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#research-and-managers&quot; aria-label=&quot;research and managers permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Research and managers&lt;/h2&gt;
@@ -3057,8 +3242,8 @@
 &lt;ul&gt;
 &lt;li&gt;&lt;strong&gt;Liquidity&lt;/strong&gt; is the right to change my mind. If I give it up, I should be paid for it, and more for ten years than for two months. It disappears when everybody wants it&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Hedge&lt;/strong&gt; when it’s cheap. In 1988–90 Japanese institutions sold insurance against their own market for almost nothing, and it fell 40%. An overpriced hedge is as bad as an overpriced share&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Buy in parts.&lt;/strong&gt; The test before the first purchase: &lt;em&gt;would I want more at a lower price?&lt;/em&gt; If not, I’m speculating, or I don’t trust the company&lt;/li&gt;
-&lt;li&gt;Prices can change value too. A weak bank with a high share price can sell shares and become strong. With a low one it may fail&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Buy in parts.&lt;/strong&gt; The test before the first purchase: &lt;em&gt;would I want more at a lower price?&lt;/em&gt; If not, I’m speculating, or I don’t trust the company. Buying something that is still dropping is called &lt;em&gt;catching a falling knife&lt;/em&gt;, so nobody gets the bottom, and buying in steps is the honest answer&lt;/li&gt;
+&lt;li&gt;Prices can change value too. George Soros calls it &lt;strong&gt;reflexivity&lt;/strong&gt;. A weak bank with a high share price can sell shares and become strong. With a low one it may fail&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Inside information:&lt;/strong&gt; stay well inside the law, even if others don’t&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&quot;if-i-dont-have-the-time&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#if-i-dont-have-the-time&quot; aria-label=&quot;if i dont have the time permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;If I don’t have the time&lt;/h3&gt;
@@ -3208,14 +3393,14 @@
 &lt;h3 id=&quot;the-balance-sheet-as-a-warning&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#the-balance-sheet-as-a-warning&quot; aria-label=&quot;the balance sheet as a warning permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;The balance sheet as a warning&lt;/h3&gt;
 &lt;ul&gt;
 &lt;li&gt;It’s used more often to find danger than bargains. Three questions: enough cash, current assets well above current debts, and nothing large falling due soon?&lt;/li&gt;
-&lt;li&gt;Usual tests: current assets at least &lt;strong&gt;twice&lt;/strong&gt; current debts, and, without inventory, at least &lt;strong&gt;equal&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;Usual tests: current assets at least &lt;strong&gt;twice&lt;/strong&gt; current debts, and, without inventory, at least &lt;strong&gt;equal&lt;/strong&gt; (the &lt;strong&gt;acid test&lt;/strong&gt;)&lt;/li&gt;
 &lt;li&gt;A failed test needs a reason. A grain company borrows heavily every season. Douglas Aircraft borrowed for real orders&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Bank loans are often the first sign.&lt;/strong&gt; Trouble rarely starts with suppliers&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;A bond about to mature&lt;/strong&gt; can kill a company that earns enough. Fisk Rubber couldn’t pay $8 million at the end of 1930. In June 1933 a Colorado Fuel bond due in 14 months sold at 45, and its &lt;em&gt;preferred share&lt;/em&gt; at 54. Both prices couldn’t be right&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Compare over years.&lt;/strong&gt; Profit − dividends should equal the growth in the owners’ account. For U.S. Industrial Alcohol there was a hole of $8.8 million in ten years&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;A loss can make a company safer.&lt;/strong&gt; If inventory falls by more than the loss, the rest has turned into cash. Plymouth Cordage lost money and doubled its cash. Mallinson lost money and ended with $20,000&lt;/li&gt;
 &lt;li&gt;The opposite happened in 1919–20: large profits, all of them in overpriced stock bought with bank loans&lt;/li&gt;
-&lt;li&gt;Over decades, ask whether the new money earned anything. U.S. Steel’s didn’t earn much&lt;/li&gt;
+&lt;li&gt;Over decades, ask whether the new money earned anything. U.S. Steel’s capital more than doubled between 1902 and 1932, from $987 million to $2,112 million, and earned 8.1% a year in the first decade, 9.6% in the second and 5.2% in the third&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&quot;what-the-balance-sheet-is-for-today&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#what-the-balance-sheet-is-for-today&quot; aria-label=&quot;what the balance sheet is for today permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;What the balance sheet is for today&lt;/h3&gt;
 &lt;ul&gt;
@@ -3327,7 +3512,11 @@
 &lt;li&gt;&lt;strong&gt;A cheap buyback can be unfair.&lt;/strong&gt; The seller is an owner too, and the company knows more. &lt;em&gt;Note: today most of us praise buybacks below value. Both can be right. Were the sellers told the facts, and who made the price low?&lt;/em&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Westmoreland Coal&lt;/strong&gt; had $2.8 million in cash and a price of $1.4 million. “Stocks sell on earnings and dividends and not on cash-asset values”&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;A buyer may need it more than I do.&lt;/strong&gt; Standard Oil of Nebraska cost $6 a share in 1939, about its net cash. Its supplier paid $17.50 to keep the outlets from a rival&lt;/li&gt;
-&lt;li&gt;Voluntary closures nearly always paid more than the market price before. &lt;em&gt;Note: these are chosen examples&lt;/em&gt;&lt;/li&gt;
+&lt;li&gt;Voluntary closures nearly always paid more than the market price before. &lt;em&gt;Note: these are chosen examples&lt;/em&gt;
+&lt;ul&gt;
+&lt;li&gt;American Glue went from $53 to over $139, Lyman Mills from $112 to $220, Federal Knitting Mills from $20 to $34&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;li&gt;Owning everything can’t be less safe than owning a limited claim on it. American Laundry’s shares cost $4.3 million in 1933, with $4 million in cash. People would have called a &lt;em&gt;bond&lt;/em&gt; of that size safe, and the shares not&lt;/li&gt;
 &lt;li&gt;They compared cheap and dear shares in eight yearly tests from 1924 to 1931 as well. The result leaned towards the cheap ones and proved nothing, and they said so&lt;/li&gt;
 &lt;li&gt;They also studied 648 companies at the end of 1938. Together they cost 47% more than their assets, but nearly half cost less. The averages hid the typical share&lt;/li&gt;
@@ -3571,7 +3760,11 @@
 &lt;/table&gt;
 &lt;h3 id=&quot;the-small-print-of-a-convertible&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#the-small-print-of-a-convertible&quot; aria-label=&quot;the small print of a convertible permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;The small print of a convertible&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Dilution.&lt;/strong&gt; If the company splits its shares or sells new ones cheaply, my conversion price should fall too. Check that the clause exists, and that it protects the face value only, not my profit&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dilution.&lt;/strong&gt; If the company splits its shares or sells new ones cheaply, my conversion price should fall too. Check that the clause exists, and that it protects the face value only, not my profit
+&lt;ul&gt;
+&lt;li&gt;Their formula: new conversion price = (old price × old shares + issue price × new shares) ÷ all shares. With 100 shares at $50 and 100 new ones sold at $30, it falls to $40&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;li&gt;The price may also &lt;strong&gt;go up&lt;/strong&gt; on dates, or as other holders convert. Anaconda had five blocks, from $53 to $65. That pushes people to convert early, which is its purpose&lt;/li&gt;
 &lt;li&gt;Bad versions: a right that only the &lt;em&gt;company&lt;/em&gt; can use, a “bond” that turns into preferred shares, a right that starts years later, and a convertible first sold far above par. At 142, AT&amp;#x26;T’s was a share with a bond’s name&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Note: start-up investors use the same two clauses today, “weighted average” and “full ratchet”&lt;/em&gt;&lt;/li&gt;
@@ -3643,7 +3836,7 @@
 &lt;/ul&gt;
 &lt;h3 id=&quot;the-evidence-for-cheapness&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#the-evidence-for-cheapness&quot; aria-label=&quot;the evidence for cheapness permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;The evidence for cheapness&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Sort all shares from cheap to dear, wait, repeat. The cheap group has won over nearly all long periods and in most countries. In 1927–2018, cheap minus dear made 3.35% a year&lt;/li&gt;
+&lt;li&gt;Sort all shares from cheap to dear, wait, repeat. The cheap group has beaten the expensive one, the &lt;strong&gt;glamour stocks&lt;/strong&gt;, over nearly all long periods and in most countries. In 1927–2018, cheap minus dear made 3.35% a year&lt;/li&gt;
 &lt;li&gt;In the bear market of the early 2000s the cheapest fifth fell 19% and the market 45%. In 2007–09 both fell 51%&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;The gain is at the extremes.&lt;/strong&gt; Avoid the dearest tenth, look in the cheapest. The middle doesn’t matter&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Losers become winners, slowly.&lt;/strong&gt; One bad year isn’t enough. After two or three bad years, the worst shares did better than the best&lt;/li&gt;
@@ -3662,7 +3855,7 @@
 &lt;/ul&gt;
 &lt;h3 id=&quot;where-should-i-look&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#where-should-i-look&quot; aria-label=&quot;where should i look permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Where should I look?&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Specialise first.&lt;/strong&gt; A man from Europe who thinks US oil is a good idea buys a lease from a man who has studied that coast for twenty years. Who wins?&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Specialise first.&lt;/strong&gt; This is the &lt;strong&gt;circle of competence&lt;/strong&gt;, and Greenwald’s version is active: not only staying out of what I don’t know, but building one small field I know better than the seller. A man from Europe who thinks US oil is a good idea buys a lease from a man who has studied that coast for twenty years. Who wins?&lt;/li&gt;
 &lt;li&gt;At least 1,000 hours for one industry. Grow outward from what I know, one step at a time&lt;/li&gt;
 &lt;li&gt;By industry, or by region. For small companies a region works well: I can talk to the customers&lt;/li&gt;
 &lt;li&gt;Inside my field: &lt;strong&gt;ugly, boring, obscure, disappointing&lt;/strong&gt;. Trouble in the industry, no analysts, bankruptcy, lawsuits, spinoffs, one bad division hiding good ones&lt;/li&gt;
@@ -3696,7 +3889,7 @@
 &lt;/ul&gt;
 &lt;h3 id=&quot;liquidations&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#liquidations&quot; aria-label=&quot;liquidations permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Liquidations&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Most people refuse to own something that is ending, so the last puff can be free&lt;/li&gt;
+&lt;li&gt;Most people refuse to own something that is ending, so the last puff can be free. That’s where the name &lt;strong&gt;cigar butt&lt;/strong&gt; comes from. Buffett later warned against buying whole &lt;em&gt;businesses&lt;/em&gt; that way: the bad business eats the bargain&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;City Investing Liquidating Trust&lt;/strong&gt;, 1985: about $5 of assets for $3, with no ticker, no analyst and tired holders. It paid out about $9 by 1991&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&quot;spinoffs&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#spinoffs&quot; aria-label=&quot;spinoffs permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Spinoffs&lt;/h3&gt;
@@ -3713,7 +3906,11 @@
 &lt;/ul&gt;
 &lt;h3 id=&quot;rights&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#rights&quot; aria-label=&quot;rights permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Rights&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;If I do nothing, I pay. A fund has 1 million shares worth $25, and each may buy one more at $15. Afterwards everything is worth $20. Use the right or sell it. Ignoring it costs 20%&lt;/li&gt;
+&lt;li&gt;If I do nothing, I pay. A fund has 1 million shares worth $25, and each may buy one more at $15. Afterwards everything is worth $20. Use the right or sell it. Ignoring it costs 20%
+&lt;ul&gt;
+&lt;li&gt;What one right is worth, before the shares trade without it: (share price − price of the new share) ÷ (rights needed for one new share + 1). Here (25 − 15) ÷ (1 + 1) = $5&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Note: this one matters for Vietnamese shares, where rights issues are common&lt;/em&gt;&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&quot;odd-papers&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#odd-papers&quot; aria-label=&quot;odd papers permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Odd papers&lt;/h3&gt;
@@ -3731,9 +3928,10 @@
 &lt;ul&gt;
 &lt;li&gt;They fail from bad operations, legal trouble or &lt;strong&gt;too much debt&lt;/strong&gt;. The third is the best for a buyer, since the business may be fine&lt;/li&gt;
 &lt;li&gt;In a US bankruptcy the company goes on working. Interest and dividends stop, bad contracts end, and cash builds up&lt;/li&gt;
-&lt;li&gt;Voluntary debt swaps often fail, because each holder does best if &lt;em&gt;the others&lt;/em&gt; accept. A condo building that needs everyone’s money for a repair has the same problem&lt;/li&gt;
+&lt;li&gt;Voluntary debt swaps often fail, because each holder does best if &lt;em&gt;the others&lt;/em&gt; accept. Klarman compares it to the &lt;strong&gt;prisoner’s dilemma&lt;/strong&gt;. A condo building that needs everyone’s money for a repair has the same problem&lt;/li&gt;
 &lt;li&gt;Three stages: just filed (most confusion, best prices), negotiating, and agreed (small and predictable)&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Method:&lt;/strong&gt; value the whole pie, correct the accounts, look for hidden assets and debts, then share it out from the top: secured, senior, junior, preferred, common. The class that is only &lt;em&gt;partly&lt;/em&gt; covered gains and loses the most&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Method:&lt;/strong&gt; value the whole pie, correct the accounts, look for hidden assets and debts, then share it out from the top: secured, senior, junior, preferred, common. The class that is only &lt;em&gt;partly&lt;/em&gt; covered gains and loses the most. It’s called the &lt;strong&gt;fulcrum security&lt;/strong&gt;&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Who can block the plan?&lt;/strong&gt; A third of one class is often enough to stop it. Whoever holds that third can ask for something in return for not delaying everyone else&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Harcourt Brace Jovanovich&lt;/strong&gt;, 1990: the business was worth $1.4–1.7 billion, and junior bonds that might get 63–95 cents sold for 25&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Bank of New England&lt;/strong&gt;, 1990: its junior bonds sold at about 10 cents while the &lt;em&gt;shares&lt;/em&gt;, paid after them, were still worth $250 million. &lt;strong&gt;Before I buy a troubled company’s shares, I look at the price of its bonds&lt;/strong&gt;&lt;/li&gt;
 &lt;li&gt;Avoid the common shares of a bankrupt company at almost any price&lt;/li&gt;
@@ -3746,12 +3944,72 @@
 &lt;li&gt;Aim to avoid a serious loss over several years, and compare everything with the safe rate&lt;/li&gt;
 &lt;li&gt;16% a year for ten years beats 20% for nine years and one loss of 15%: $4,411 against $4,386 on $1,000. The second investor looks better in nine years out of ten&lt;/li&gt;
 &lt;li&gt;After a fall of 50% I need 100%&lt;/li&gt;
+&lt;li&gt;Klarman’s reason is &lt;strong&gt;compounding&lt;/strong&gt;. $1,000 becomes:&lt;/li&gt;
+&lt;/ul&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Yearly return&lt;/th&gt;
+&lt;th&gt;5 years&lt;/th&gt;
+&lt;th&gt;10 years&lt;/th&gt;
+&lt;th&gt;20 years&lt;/th&gt;
+&lt;th&gt;30 years&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;6%&lt;/td&gt;
+&lt;td&gt;$1,338&lt;/td&gt;
+&lt;td&gt;$1,791&lt;/td&gt;
+&lt;td&gt;$3,207&lt;/td&gt;
+&lt;td&gt;$5,743&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;8%&lt;/td&gt;
+&lt;td&gt;$1,469&lt;/td&gt;
+&lt;td&gt;$2,159&lt;/td&gt;
+&lt;td&gt;$4,661&lt;/td&gt;
+&lt;td&gt;$10,063&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;10%&lt;/td&gt;
+&lt;td&gt;$1,611&lt;/td&gt;
+&lt;td&gt;$2,594&lt;/td&gt;
+&lt;td&gt;$6,727&lt;/td&gt;
+&lt;td&gt;$17,449&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;12%&lt;/td&gt;
+&lt;td&gt;$1,762&lt;/td&gt;
+&lt;td&gt;$3,106&lt;/td&gt;
+&lt;td&gt;$9,646&lt;/td&gt;
+&lt;td&gt;$29,960&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;16%&lt;/td&gt;
+&lt;td&gt;$2,100&lt;/td&gt;
+&lt;td&gt;$4,411&lt;/td&gt;
+&lt;td&gt;$19,461&lt;/td&gt;
+&lt;td&gt;$85,850&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;20%&lt;/td&gt;
+&lt;td&gt;$2,488&lt;/td&gt;
+&lt;td&gt;$6,192&lt;/td&gt;
+&lt;td&gt;$38,338&lt;/td&gt;
+&lt;td&gt;$237,376&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;ul&gt;
+&lt;li&gt;A modest rate kept for a long time does the work. One large loss can undo years of it&lt;/li&gt;
 &lt;li&gt;Judge in absolute terms: “you cannot, after all, spend relative performance”&lt;/li&gt;
 &lt;li&gt;Work &lt;strong&gt;from the bottom up&lt;/strong&gt;. Top-down needs five guesses in a row to be right. At 80% each, that’s a 33% chance&lt;/li&gt;
 &lt;li&gt;Risk doesn’t create return. A low price does. High return with low risk exists where others won’t look, and high risk with low return is anything popular&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Beta&lt;/strong&gt; knows nothing about the business, the price or whether I must sell. Price swings matter in three cases: I have to sell, the company has to raise money, or I want to buy and have no cash&lt;/li&gt;
 &lt;li&gt;Be ready for futures unlike the present. I insure a house against a flood that may never come&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Keep cash coming in.&lt;/strong&gt; Holdings that end, pay or get bought give me money when prices are low&lt;/li&gt;
+&lt;li&gt;Cash also has a hidden use. Being fully invested, or stuck in something I can’t sell, has an &lt;strong&gt;opportunity cost&lt;/strong&gt;: the good purchase I can’t make later&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h2 id=&quot;who-is-on-the-other-side-and-what-do-they-want&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#who-is-on-the-other-side-and-what-do-they-want&quot; aria-label=&quot;who is on the other side and what do they want permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Who is on the other side, and what do they want?&lt;/h2&gt;
 &lt;p&gt;&lt;em&gt;The first third of&lt;/em&gt; Margin of Safety &lt;em&gt;is about everybody who makes me lose money, beginning with me. It explains where bargains come from: the foolishness here is the opportunity later.&lt;/em&gt;&lt;/p&gt;
@@ -3760,7 +4018,7 @@
 &lt;li&gt;Traders bid up some tins of sardines. A buyer opened one and became ill. The seller explained that these were for trading, not for eating&lt;/li&gt;
 &lt;li&gt;If the market closed for ten years, would I still want it?&lt;/li&gt;
 &lt;li&gt;A factory, a rented house and a forest give their owner cash. Paintings, coins and baseball cards depend on the next buyer. A savings bank that later failed paid $13 million for one painting&lt;/li&gt;
-&lt;li&gt;An investor can gain from three things: the cash the business makes, a higher multiple, and a smaller gap to value. A speculator needs somebody to pay more&lt;/li&gt;
+&lt;li&gt;An investor can gain from three things: the cash the business makes, a higher multiple, and a smaller gap to value. A speculator needs somebody to pay more: a &lt;strong&gt;greater fool&lt;/strong&gt;, and if nobody comes, it’s me&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Disk drives&lt;/strong&gt;, 1983: twelve companies were worth $5.4 billion together, and $1.5 billion by the end of 1984. The industry was real and grew enormously. Most of its investors lost&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;The Spain Fund&lt;/strong&gt;, 1989, rose to more than double the value of the shares it owned. Anybody could buy the same shares in Spain&lt;/li&gt;
 &lt;li&gt;Mr. Market’s trap is &lt;strong&gt;feedback&lt;/strong&gt;: a rising price feels like proof that I’m right&lt;/li&gt;
@@ -3791,6 +4049,47 @@
 &lt;li&gt;They ask what others will buy next, while the others ask the same. Clients demand it, so both are to blame&lt;/li&gt;
 &lt;li&gt;Would I eat in a restaurant where the chef eats elsewhere? A Roman engineer stood under his own arch when the supports came away&lt;/li&gt;
 &lt;li&gt;Their rules: always fully invested, no small companies, no bankrupt ones, no shares without a dividend, one narrow box. A fund of $1 billion with twenty positions couldn’t look at a company worth less than $1 billion. In 1991 only 559 were bigger&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Window dressing:&lt;/strong&gt; before the quarterly report, some sell the embarrassing shares and buy the winners, so that the list looks good. It makes cheap shares cheaper&lt;/li&gt;
+&lt;li&gt;Professionals time the market as badly as everybody else. Graham and Dodd added up the cash of twelve investment funds:&lt;/li&gt;
+&lt;/ul&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Date&lt;/th&gt;
+&lt;th&gt;Dow&lt;/th&gt;
+&lt;th&gt;Cash and government bonds&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;September 1937&lt;/td&gt;
+&lt;td&gt;154.5&lt;/td&gt;
+&lt;td&gt;$35 million&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;March 1938&lt;/td&gt;
+&lt;td&gt;99&lt;/td&gt;
+&lt;td&gt;&lt;strong&gt;$83 million&lt;/strong&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;December 1938&lt;/td&gt;
+&lt;td&gt;154.8&lt;/td&gt;
+&lt;td&gt;$27 million&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;June 1939&lt;/td&gt;
+&lt;td&gt;130.6&lt;/td&gt;
+&lt;td&gt;$36 million&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;September 1939&lt;/td&gt;
+&lt;td&gt;152.5&lt;/td&gt;
+&lt;td&gt;$24 million&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;ul&gt;
+&lt;li&gt;They held the most cash when shares were cheapest&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;For a small investor, that’s an advantage that costs nothing&lt;/em&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Portfolio insurance&lt;/strong&gt; promised safety by selling when prices fell. In October 1987 everybody’s program sold at once. A rule that is safe for one can be dangerous when all follow it. &lt;em&gt;Any developer who has seen a thousand clients retry at the same second knows this&lt;/em&gt;&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Index funds:&lt;/strong&gt; he called them a fad, because if everybody indexes, nobody sets prices, and because changes in the index force purchases at any price. &lt;em&gt;Note: this is the book’s clearest mistake. His own evidence against professionals is the best argument for the index&lt;/em&gt;&lt;/li&gt;
@@ -3979,7 +4278,7 @@
 &lt;li&gt;The best businesses almost never sell below book value. Carefully estimated future earnings can be a margin of safety too&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Microsoft&lt;/strong&gt;, 2010: ten years of growing earnings and a falling price, while everybody feared tablets&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;CVS&lt;/strong&gt;, 2010: split it into two businesses, value one, and see what the other costs&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Mortgages&lt;/strong&gt;, 2009: everybody hated them. The question was whether the price assumed something even worse than the facts&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mortgages&lt;/strong&gt;, 2009: everybody hated them. The question was whether the price assumed something even worse than the facts. One group of 246 loans, on homes once appraised at $71.4 million and by then worth about $38.6 million, cost $24.3 million. His average return on these mortgages was 12.5%&lt;/li&gt;
 &lt;li&gt;Paying 50 times earnings: at 30% growth I make 17% a year, if the multiple ends at 30. At 15% growth, and a multiple of 20, I &lt;em&gt;lose&lt;/em&gt; 4% a year&lt;/li&gt;
 &lt;li&gt;Cash is what is left when nothing qualifies. And one fund made 18% a year while its average investor lost money, because of when they came and went&lt;/li&gt;
 &lt;/ul&gt;
@@ -4008,6 +4307,7 @@
 &lt;li&gt;Quality helps in a storm. The Argentine brewer &lt;strong&gt;Quilmes&lt;/strong&gt; could raise prices after the peso lost 75%&lt;/li&gt;
 &lt;li&gt;Choose companies, not the index, which is often full of banks and state groups. &lt;em&gt;Note: they are stock pickers. For most people a cheap broad fund is still the honest choice&lt;/em&gt;&lt;/li&gt;
 &lt;li&gt;Go when nobody wants to: India in 2001, Vietnam in 2010. They found good consumer companies while the banks and property companies were in crisis&lt;/li&gt;
+&lt;li&gt;Emerging markets swing far more. Their P/E was 50–60% below the American one in 1998–99 and 2001–02, equal or higher in 1995–96 and around 2013, and 40–50% below when the essay was written in 2022&lt;/li&gt;
 &lt;li&gt;A safer road is a global company with strict rules at home. In 2009 Heineken cost 17 times earnings, and its Indian partner 46&lt;/li&gt;
 &lt;li&gt;&lt;em&gt;Note: for my Vietnamese shares, three points go on the checklist: who controls it, what do they want, and what happens to small owners when money is raised&lt;/em&gt;&lt;/li&gt;
 &lt;/ul&gt;
@@ -4062,6 +4362,46 @@
 &lt;/ol&gt;
 &lt;/li&gt;
 &lt;li&gt;Bonds had three problems in place of one: is it safe, what will rates do, and what will the money be worth?&lt;/li&gt;
+&lt;li&gt;Their first table asks what a “normal” price even is. Three calm periods, on average:&lt;/li&gt;
+&lt;/ul&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;&lt;/th&gt;
+&lt;th&gt;1911–13&lt;/th&gt;
+&lt;th&gt;1923–25&lt;/th&gt;
+&lt;th&gt;1936–38&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Dow, price ÷ earnings&lt;/td&gt;
+&lt;td&gt;10.1&lt;/td&gt;
+&lt;td&gt;9.5&lt;/td&gt;
+&lt;td&gt;16.3&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Dow, dividend yield&lt;/td&gt;
+&lt;td&gt;6.3%&lt;/td&gt;
+&lt;td&gt;5.5%&lt;/td&gt;
+&lt;td&gt;4.5%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;U.S. Steel, price ÷ earnings&lt;/td&gt;
+&lt;td&gt;8.6&lt;/td&gt;
+&lt;td&gt;8.1&lt;/td&gt;
+&lt;td&gt;28.8&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Good railway bonds, yield&lt;/td&gt;
+&lt;td&gt;4.1%&lt;/td&gt;
+&lt;td&gt;4.7%&lt;/td&gt;
+&lt;td&gt;3.7%&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;ul&gt;
+&lt;li&gt;Twenty-five years of history gave no fixed normal. The market paid much more for each dollar of profit in the third period, when business was worse than in the second&lt;/li&gt;
 &lt;li&gt;Their answer: for leading companies, wait for a depressed market. For the unpopular ones, there is something to find at almost any time, except perhaps at the top of a boom&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h3 id=&quot;does-it-still-work&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#does-it-still-work&quot; aria-label=&quot;does it still work permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Does it still work?&lt;/h3&gt;
@@ -4205,24 +4545,37 @@
 &lt;/ul&gt;
 &lt;h1 id=&quot;words&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#words&quot; aria-label=&quot;words permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Words&lt;/h1&gt;
 &lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Acid test:&lt;/strong&gt; cash and receivables at least equal to current debts&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Barrier to entry:&lt;/strong&gt; something the company inside can do and a newcomer can’t&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Book value:&lt;/strong&gt; what the accounts say the owners have&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Catalyst:&lt;/strong&gt; an event that turns value into money for the owners&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Circle of competence:&lt;/strong&gt; the field I know better than the person I trade with&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Convertible:&lt;/strong&gt; a bond or preferred share that can be exchanged for common shares&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Coverage:&lt;/strong&gt; how many times profit pays all the fixed charges&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Cumulative:&lt;/strong&gt; missed dividends add up and must be paid later&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Current-asset value (net-net):&lt;/strong&gt; cash, receivables and inventory, minus every debt&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dilution:&lt;/strong&gt; what present owners lose when others get shares cheaply&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Earning power:&lt;/strong&gt; profits shown over several years, plus a good reason to expect them to continue&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Earnings power value (EPV):&lt;/strong&gt; today’s normal profit ÷ the return I require. No growth&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Economies of scale:&lt;/strong&gt; lower cost per unit for the largest company in a market&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Enterprise value:&lt;/strong&gt; the price of the whole business, debt included and spare cash taken out&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Fade:&lt;/strong&gt; the yearly chance that a franchise loses its protection&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Fallen angel:&lt;/strong&gt; a bond that was good when issued and has weakened since&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Franchise:&lt;/strong&gt; a business that competitors can’t enter on equal terms. Nothing to do with restaurants&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Fulcrum security:&lt;/strong&gt; the class of claims only partly covered by a bankrupt company’s value&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Glamour stock:&lt;/strong&gt; popular and expensive, the opposite of a value stock&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Greater fool:&lt;/strong&gt; the person a speculator needs, who will pay even more&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Hedge:&lt;/strong&gt; something that should rise when my holding falls&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Income bond:&lt;/strong&gt; pays interest only if it’s earned&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Intrinsic value:&lt;/strong&gt; the value supported by facts. Always a range&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Liquidation value:&lt;/strong&gt; what the assets would bring if the business closed&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Margin of safety:&lt;/strong&gt; the distance between value and price that pays for my mistakes&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mr. Market:&lt;/strong&gt; Graham’s name for the moods behind daily prices&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Network effect:&lt;/strong&gt; a product becomes more useful as more people use it&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Opportunity cost:&lt;/strong&gt; what I lose because I can’t take the next chance&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Private market value:&lt;/strong&gt; what an informed industrial buyer would pay for the whole&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Pyramid:&lt;/strong&gt; companies stacked on companies, with debt at every level&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Reflexivity:&lt;/strong&gt; a price that changes the business behind it&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Reproduction value:&lt;/strong&gt; what a rival would spend to build the same business today&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Rights:&lt;/strong&gt; a chance for present owners to buy new shares first, usually cheaply&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Sinking fund:&lt;/strong&gt; money used each year to repay part of a debt&lt;/li&gt;
@@ -4230,10 +4583,23 @@
 &lt;li&gt;&lt;strong&gt;Value trap:&lt;/strong&gt; cheap against its assets, and it stays that way because managers waste them&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Warrant:&lt;/strong&gt; a long right to buy shares at a fixed price&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Watered stock:&lt;/strong&gt; shares issued for more than was really paid in&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Window dressing:&lt;/strong&gt; changing a portfolio just before a report, for its looks&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h1 id=&quot;quotes&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#quotes&quot; aria-label=&quot;quotes permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;Quotes&lt;/h1&gt;
 &lt;p&gt;&lt;strong&gt;Graham and Dodd&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;“Many shall be restored that now are fallen, and many shall fall that now are in honor.” The line from the Roman poet Horace that opens the book&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“We must recognize, however, that intrinsic value is an elusive concept.”&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“Where growth is generally expected, the price is rarely reasonable.”&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;“only strong companies have strong bonds”&lt;/p&gt;
+&lt;/li&gt;
 &lt;li&gt;
 &lt;p&gt;“to regard investment quality as something independent of price is a fundamental and dangerous error”&lt;/p&gt;
 &lt;/li&gt;
@@ -4258,6 +4624,10 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;Klarman&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;“loss avoidance must be the cornerstone of your investment philosophy”&lt;/li&gt;
+&lt;li&gt;“By itself risk does not create incremental return; only price can accomplish that.”&lt;/li&gt;
+&lt;li&gt;“Price decline alone does not make a security a bargain”&lt;/li&gt;
+&lt;li&gt;“the marriage of a contrarian streak and a calculator”, his description of value investing in the new preface to &lt;em&gt;Security Analysis&lt;/em&gt;&lt;/li&gt;
 &lt;li&gt;“you cannot, after all, spend relative performance”&lt;/li&gt;
 &lt;li&gt;“the avoidance of loss is the surest way to ensure a profitable outcome”&lt;/li&gt;
 &lt;li&gt;“The trick of successful investors is to sell when they want to, not when they have to.”&lt;/li&gt;
@@ -4265,9 +4635,16 @@
 &lt;/ul&gt;
 &lt;p&gt;&lt;strong&gt;Greenwald and co-authors&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
+&lt;li&gt;“It is not size but size in a specific market that matters.”&lt;/li&gt;
+&lt;li&gt;“The irrationality of others creates opportunities; your own irrationality creates losses.”&lt;/li&gt;
 &lt;li&gt;“The ideal price for growth is zero: pay in full for the current assets or earnings power and get the growth for free.”&lt;/li&gt;
 &lt;li&gt;“The moment of purchase is the time of maximum risk if by risk you mean a permanent loss.”&lt;/li&gt;
 &lt;li&gt;“No franchise is eternal.”&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;The modern essays&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;“if we avoid the losers, the winners will take care of themselves” (Howard Marks, the motto of his firm)&lt;/li&gt;
+&lt;li&gt;“a spreadsheet, no matter how good, is not business reality” (Steven Romick)&lt;/li&gt;
 &lt;/ul&gt;
 &lt;h1 id=&quot;references&quot; style=&quot;position:relative;&quot;&gt;&lt;a href=&quot;#references&quot; aria-label=&quot;references permalink&quot; class=&quot;anchor before&quot;&gt;&lt;svg aria-hidden=&quot;true&quot; focusable=&quot;false&quot; height=&quot;16&quot; version=&quot;1.1&quot; viewBox=&quot;0 0 16 16&quot; width=&quot;16&quot;&gt;&lt;path fill-rule=&quot;evenodd&quot; d=&quot;M4 9h1v1H4c-1.5 0-3-1.69-3-3.5S2.55 3 4 3h4c1.45 0 3 1.69 3 3.5 0 1.41-.91 2.72-2 3.25V8.59c.58-.45 1-1.27 1-2.09C10 5.22 8.98 4 8 4H4c-.98 0-2 1.22-2 2.5S3 9 4 9zm9-3h-1v1h1c1 0 2 1.22 2 2.5S13.98 12 13 12H9c-.98 0-2-1.22-2-2.5 0-.83.42-1.64 1-2.09V6.25c-1.09.53-2 1.84-2 3.25C6 11.31 7.55 13 9 13h4c1.45 0 3-1.69 3-3.5S14.5 6 13 6z&quot;&gt;&lt;/path&gt;&lt;/svg&gt;&lt;/a&gt;References&lt;/h1&gt;
 &lt;ul&gt;
